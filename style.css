@@ -1,0 +1,239 @@
+@font-face {
+    font-family: 'Leo'; /*a name to be used later*/
+    src: url('ofont.ru_LeoHand.ttf'); /*URL to font*/
+}
+   
+
+body {
+    margin: 0;
+    padding: 0 0 50px 0p;
+    background-color: lightgray;
+    position: relative;
+    font-family: "Arial", 'Times New Roman', Times, serif;
+    color: rgb(66, 66, 66)
+}
+
+p {
+    text-align: justify;
+}
+
+abbr {
+    text-decoration: none;
+}
+
+/* General Layout */
+
+.page-wrapper {
+    display: flex;
+    /* flex-wrap: wrap */
+    
+}
+
+.intro {
+    flex: 0 0 20%;
+    background-color: bisque;
+    padding: 1em;
+    box-shadow: 0px 10px 10px 2px #666666;
+    z-index: 100;
+}
+
+.main {
+    flex: 1 0 50%;
+    background-color: darkgray;
+    /* padding: 1em; */
+    
+}
+
+.sidebar {
+    flex: 0 0 15%;
+    padding: 1em;
+    box-shadow: 0px -10px 10px 2px #666666;
+}
+
+footer {
+    display: block;
+    background-color: rgb(185, 177, 168);
+    width: 100%;
+    height: 50px;
+}
+
+
+
+/* Menu Stylings */
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 1em;
+    
+}
+
+.design-selection li {
+    padding: 0.4em;
+    /* background-color: bisque; */
+    box-shadow: 1px 1px 10px#666666;
+}
+
+.sidebar .design-name {
+    text-decoration: none;
+    display: block;
+    font-size: larger;
+}
+
+.sidebar .designer-name {
+    text-decoration: none;
+}
+
+
+/* Titles */
+h1 {
+    font-family: 'Leo';
+    font-size: 3em;
+    line-height: 1;
+    color:black;
+    margin-bottom: 0;
+}
+
+h2, h3 {
+    color: black;
+}
+
+
+
+/* Main Sections  */
+
+.participation {
+    background-color: rgb(185, 177, 168);
+    /* border: solid 2px;
+    border-radius: 15px; */
+    padding: 1em;
+}
+
+.explanation {
+    padding: 1em;
+}
+
+.benefits {
+    padding: 1em;
+}
+
+.requirements {
+    padding: 1em;
+}
+
+
+/* Summary */
+.summary {
+    border-top: solid 2px rgba(66, 66, 66, 0.5);
+    
+}
+
+header h2 {
+    font-size: 1em;
+    color: #666666;
+    text-align: right;
+    margin-top: 0;
+}
+
+
+/* Download the example */
+.intro .summary p:nth-child(2) {
+    background-color: #666666;
+    color: rgb(185, 177, 168);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5em;
+    height: 3em;
+    border-bottom-right-radius: 20%;
+    gap: 1ch;
+    text-align: left;
+    text-wrap: nowrap;
+}
+
+.intro .summary p a {
+    text-decoration: none;
+    color: bisque;
+}
+
+.intro .summary p a:hover {
+    text-decoration: none;
+    color: black;
+}
+
+
+/* Main Links */
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color:bisque;
+}
+
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 5em;
+}
+
+footer a {
+    text-decoration: none;
+    border: solid 2px bisque;
+    border-radius: 100%;
+    height: 3em;
+    width: 3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:bisque;
+    background-color: #666666;
+    font-weight: 550;
+    box-shadow: #666666 1px 2px 1px;
+}
+
+footer a:hover {
+    background-color: bisque;
+    color:#666666;
+    border-color: #666666;
+}
+
+
+@media screen and (max-width: 1090px) {
+    .page-wrapper {
+        flex-direction: column;
+        /* flex-wrap: wrap; */
+    }
+    /* Download the example */
+    .intro .summary p:nth-child(2) {
+        background-color: #666666;
+        color: rgb(185, 177, 168);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.5em;
+        height: 3em;
+        border-bottom-right-radius: 20%;
+        border-bottom-left-radius: 20%;
+        gap: 1ch;
+        text-align: left;
+        text-wrap: nowrap;
+    }
+
+     .intro {
+        box-shadow: 0px 2px 6px #666666;
+    } 
+
+    .sidebar {
+        box-shadow: 0px -2px 6px #666666;
+    }
+    
+
+}
+
